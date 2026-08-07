@@ -6,6 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles.css">
+    <script src="https://js.puter.com/v2/"></script>
     <title>GASTO DA FOTO</title>
 </head>
 
@@ -13,7 +14,7 @@
 
     <div>
 
-        <h1>📸 Gasto na Foto</h1>
+        <h1>📸 Gasto na  Foto</h1>
         <p class="topo">Fotografe o comprovante. A IA anota pra você.</p>
     
     </div>
@@ -21,6 +22,7 @@
     <div class="caixa-total">
 
         <p>Total gasto</p>
+           
         <h2 class="total-gasto">R$ 0,00</h2>
         <p>0 comprovantes lidos</p>
 
@@ -32,9 +34,11 @@
      <!-- change - mudar -->
     <label>
         🧾 Toque para fotografar o comprovante
-        <input onchange="lerFoto()" type="file" accept="image/*">
+        <input class="foto" onchange="lerFoto()" type="file" accept="image/*">
     </label>
+    <div class="list-comprovantes">
 
+    </div>
 </body>
 
 <script src="scripts.js"></script>
